@@ -1,6 +1,4 @@
 @LibraryManagement.API_HostAddress = http://localhost:5081
 
-GET {{LibraryManagement.API_HostAddress}}/weatherforecast/
+GET {{LibraryManagement.API_HostAddress}}
 Accept: application/json
-
-###
